@@ -3,7 +3,10 @@
 All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses semantic versioning.
 
-## [Unreleased]
+## [0.3.2] - 2026-12-07
+
+### Security
+- Updated the locked `filelock` dependency from 4.2.10 to 4.3.3, which fixes GHSA-69rv-9gxw-r2jh, GHSA-gvhc-qmqx-22pq and GHSA-jcf5-mpj4-xfg8 (patched in 4.3.0).
 
 ## [0.3.1] - 2026-11-26
 
